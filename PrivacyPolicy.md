@@ -1,4 +1,3 @@
-# Privacy Policy
 As an open-source application, we are committed to transparency and ensuring your privacy is protected. Memola does not collect, store, or share any personal data under any circumstances.
 
 ### Data Collection and Usage
